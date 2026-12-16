@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "launcher": {
-    "version": "1.4.0",
-    "url": "https://github.com/lyprot/BlackAura-Launcher/releases/download/v1.4.0/BALauncher.exe",
-    "sha256": "ff3b6c648ccd03d9a6d746365fc466fa42c3128382a72a586bde03e698c6d456",
-    "size": 73223813
+    "version": "2.0.0",
+    "url": "https://github.com/lyprot/BlackAura-Launcher/releases/download/v2.0.0/BALauncher.exe",
+    "size": 75127032,
+    "sha256": "037a8506d94ed4c796b029d53a138575e1e6ffcc1c28ebc40484b95fe41c5aff"
   }
 }
