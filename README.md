@@ -39,7 +39,7 @@ BlackAURA — неофициальный лаунчер для Minecraft: Java E
 
 В сборке есть моды BlackAURA, в том числе Loot Cases, Timelapse Sleep и Day & Night. Для её загрузки и запуска каждому игроку нужен собственный Premium. При недоступности сети установленную сборку можно запустить на том же устройстве до 24 часов с последней успешной проверки в пределах срока ключа и доступа.
 
-[BlackAURA Premium на Boosty](https://boosty.to/blackaura) — 449 ₽ в месяц. После оформления привяжите тот же Telegram к Boosty, вступите в закрытую группу BlackAURA Premium через Boosty и повторите проверку в разделе **Мой аккаунт**.
+[BlackAURA Premium на Boosty](https://boosty.to/blackaura). После оформления привяжите тот же Telegram к Boosty, вступите в закрытую группу BlackAURA Premium через Boosty и повторите проверку в разделе **Мой аккаунт**.
 
 [ВКонтакте](https://vk.ru/blackauralauncher) · [Сообщить об ошибке](https://vk.me/blackauralauncher)
 
