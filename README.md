@@ -2,7 +2,7 @@
 
 Лаунчер для Minecraft Java Edition. Создавайте отдельные установки с модами и играйте с друзьями в своём мире через интернет.
 
-**[Скачать для Windows](https://github.com/lyprot/BlackAura-Launcher/releases/latest/download/BALauncher.exe)** · [Все выпуски](https://github.com/lyprot/BlackAura-Launcher/releases) · [Telegram](https://t.me/blackauralauncher) · [ВКонтакте](https://vk.ru/blackauralauncher) · [Помощь](https://vk.me/blackauralauncher)
+**[Скачать для Windows](https://github.com/lyprot/BlackAura-Launcher/releases/latest/download/BALauncher.exe)** · **[Скачать для macOS](https://github.com/lyprot/BlackAura-Launcher/releases/download/v2.0.8-macOS/BlackAura-Launcher-macOS-v2.0.8.zip)** · [Все выпуски](https://github.com/lyprot/BlackAura-Launcher/releases) · [Telegram](https://t.me/blackauralauncher) · [ВКонтакте](https://vk.ru/blackauralauncher) · [Помощь](https://vk.me/blackauralauncher)
 
 ![BlackAURA Launcher](docs/blackaura-launcher-hero.png)
 
