@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "launcher": {
+    "version": "2.0.8",
+    "url": "https://github.com/lyprot/BlackAura-Launcher/releases/download/v2.0.8/BALauncher.exe",
+    "sha256": "841c2ba4c675603f9bce9d22618943ce51194ecf9a8e8ad6c81e594a8d211ded",
+    "size": 121671372
+  }
+}
